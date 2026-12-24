@@ -19,7 +19,8 @@ Extension cho Chrome và Edge (120 trở lên) · Manifest V3 · Không cần m�
 <img width="886" height="682" alt="image" src="https://github.com/user-attachments/assets/76c10e1a-ff1a-466c-ab9e-826671fd2232" />
 
 Người ngoài sẽ thấy kiểu 
-![Uploading image.png…]()
+<img width="1217" height="416" alt="image" src="https://github.com/user-attachments/assets/edefcbd3-208e-4ef6-a035-35ae898dba54" />
+
 
 Tin được mã hoá trên máy bạn trước khi vào ô soạn tin của Teams. Teams chỉ nhận và lưu phần mã; người nhận có extension
 và đúng khoá thì đọc được ngay trong khung chat. Trong trình duyệt, extension hiện với tên **Mã hoá chat cho Teams**.
