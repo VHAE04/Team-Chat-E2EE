@@ -1,0 +1,48 @@
+/* Styles for Teams' own nodes around our messages. What we draw ourselves is styled in its shadow root. */
+
+[data-tce-hidden] {
+  display: none !important;
+}
+
+/* Text directly in this element cannot be selected by CSS, so it is shrunk to nothing. */
+[data-tce-bare] {
+  font-size: 0 !important;
+  line-height: 0 !important;
+}
+/* Gives a quoted message next to such text its size back; ":where" lets Teams' own rules win. */
+:where([data-tce-bare] > *) {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+tce-message {
+  font-size: 14px !important;
+  line-height: 20px !important;
+}
+
+/*
+ * An outline takes no room and follows the bubble's rounded corners. It is drawn inside the edge
+ * because the scrolling list and neighbouring bubbles cut off or cover what is outside.
+ * The colours have a contrast of at least 3:1 on Teams' light and dark bubbles.
+ */
+[data-tce-frame] {
+  outline: 2px solid #8a8a8a !important;
+  outline-offset: -2px !important;
+}
+[data-tce-frame="pending"] {
+  outline-style: dashed !important;
+}
+[data-tce-frame="ok"] {
+  outline-color: #13a10e !important;
+}
+[data-tce-frame="error"] {
+  outline-color: #d9434a !important;
+}
+[data-tce-frame="key"] {
+  outline-color: #2b88d8 !important;
+}
+/* Without a bubble the frame is on the text itself, which has no padding to draw in. */
+[data-message-content][data-tce-frame],
+[id^="content-"][data-tce-frame] {
+  outline-offset: 2px !important;
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+*.pem
+*.key
+.env*
+tests/e2e/.artifacts/
+
+# State files of the ruflo tool
+.claude-flow/
+.swarm/
+ruvector.db
+
+# Clone of another project, for reference only
+rusty/

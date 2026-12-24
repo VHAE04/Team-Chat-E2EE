@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Giải mã tin Teams</title>
+    <!-- config/build.mjs puts the policy, the style and the script here, in place of these two names. -->
+    <link rel="stylesheet" href="decrypt.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Giải mã tin Teams</h1>
+      <p>Mở tin của extension "Mã hoá chat cho Teams" trên máy không có extension. Trang này chạy được khi không có mạng.</p>
+      <p class="trust">
+        Khoá và tin chỉ ở trên thiết bị này: trang không lưu và không gửi chúng đi đâu. Nhưng trang được bạn giao private key, nên
+        chỉ mở trang từ nơi bạn tin tưởng, tốt nhất là file bạn tự tải từ extension của mình.
+      </p>
+      <p class="error" role="alert" data-ref="notice">
+        Trang chưa chạy được vì cần JavaScript. Hãy lưu trang thành file trên máy rồi mở bằng Chrome, Edge, Firefox hoặc Safari bản
+        mới.
+      </p>
+
+      <div class="panel">
+        <label for="cipher-input">Phần mã</label>
+        <p class="soft" id="cipher-hint">Trong Teams, bấm nút chép ở khối code của tin, rồi dán vào đây. Mỗi lần một tin.</p>
+        <textarea
+          id="cipher-input"
+          class="mono"
+          rows="5"
+          placeholder="E1{…}"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          translate="no"
+          aria-describedby="cipher-hint"
+          data-ref="cipher-input"
+        ></textarea>
+      </div>
+
+      <div class="panel">
+        <div class="field-head">
+          <label for="private-pem">Private key</label>
+          <label class="file">
+            Chọn file private.pem
+            <input type="file" data-ref="private-file" />
+          </label>
+        </div>
+        <p class="soft" id="private-hint">Chọn file, hoặc dán nội dung file vào ô dưới. Chữ trong ô được che.</p>
+        <textarea
+          id="private-pem"
+          class="mono secret"
+          rows="3"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          translate="no"
+          aria-describedby="private-hint"
+          data-ref="private-pem"
+        ></textarea>
+        <p class="soft" role="status" data-ref="file-note"></p>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="primary main-button" data-ref="decrypt">Giải mã</button>
+      </div>
+      <p class="error" role="alert" data-ref="decrypt-error"></p>
+      <div aria-live="polite">
+        <div class="result" data-ref="decrypt-result" hidden>
+          <h2>Nội dung tin</h2>
+          <div class="plain" dir="auto" translate="no" data-ref="decrypt-output"></div>
+          <div class="actions">
+            <button type="button" data-ref="copy-output">Chép nội dung</button>
+            <span class="soft" data-ref="copy-note"></span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="decrypt.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Microsoft Teams</title>
+<style>
+:root { --colorNeutralBackground1: #ffffff; --colorNeutralBackground3: #f5f5f5; --colorNeutralForeground1: #242424; --colorNeutralForeground2: #424242; --colorNeutralStroke1: #d1d1d1; --colorStrokeFocus2: #000000; --mine: #e8ebfa; }
+:root[data-theme="dark"] { --colorNeutralBackground1: #292929; --colorNeutralBackground3: #141414; --colorNeutralForeground1: #ffffff; --colorNeutralForeground2: #d6d6d6; --colorNeutralStroke1: #666666; --colorStrokeFocus2: #ffffff; --mine: #2b2b40; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/20px "Segoe UI", system-ui, sans-serif; color: var(--colorNeutralForeground1); background: var(--colorNeutralBackground3); }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+p { margin: 0; }
+a { color: inherit; }
+.app { display: flex; height: 100vh; }
+nav { width: 220px; padding: 12px 8px; display: flex; flex-direction: column; gap: 2px; }
+nav button { padding: 10px; text-align: left; border-radius: 4px; }
+nav button[aria-current="true"] { background: var(--colorNeutralBackground1); }
+main { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--colorNeutralBackground1); }
+.header { display: flex; gap: 16px; align-items: center; padding: 8px 20px; border-bottom: 1px solid var(--colorNeutralStroke1); }
+.header h2 { margin: 0; font-size: 16px; }
+.pane { flex: 1; min-height: 0; }
+.viewport { height: 100%; overflow-y: auto; overflow-anchor: none; padding: 12px 24px; }
+[data-tid="chat-pane-item"] { padding: 6px 0; }
+.fui-ChatMyMessage { margin-left: 25%; }
+.fui-ChatMessage { margin-right: 25%; }
+time, .edited { margin-left: 8px; color: var(--colorNeutralForeground2); font-size: 12px; }
+.bubble { padding: 8px 12px; border-radius: 6px; background: var(--colorNeutralBackground3); overflow-wrap: anywhere; }
+.fui-ChatMyMessage .bubble { background: var(--mine); }
+[data-tid="message-actions-menu-hidden-button"] { position: absolute; width: 1px; height: 1px; padding: 0; opacity: 0; }
+[data-tid="quoted-reply-card"] { border-left: 3px solid var(--colorNeutralStroke1); padding: 4px 8px; margin-bottom: 4px; }
+[data-tid="message-pane-footer"] { padding: 8px 24px 16px; }
+.compose { border: 1px solid var(--colorNeutralStroke1); border-radius: 4px; }
+[data-tid="ckeditor"] { min-height: 36px; max-height: 160px; overflow-y: auto; padding: 8px 12px; outline: none; overflow-wrap: anywhere; }
+.tools { display: flex; justify-content: flex-end; }
+.xq-shell { margin: 4px 0; border: 1px solid var(--colorNeutralStroke1); border-radius: 4px; background: var(--colorNeutralBackground1); }
+.xq-top { display: flex; justify-content: space-between; padding: 4px 8px; font-size: 12px; border-bottom: 1px solid var(--colorNeutralStroke1); }
+.xq-body { display: flex; gap: 8px; padding: 8px; }
+.xq-count { color: var(--colorNeutralForeground2); }
+pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; font: 12px/18px ui-monospace, monospace; }
+.ck-body-wrapper { display: none; }
+</style>
+</head>
+<body><div id="app"></div><script src="/mock.js"></script></body>
+</html>

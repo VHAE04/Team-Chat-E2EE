@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Mã hoá chat cho Teams</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Mã hoá chat cho Teams</h1>
+      <p data-ref="popup-identity">Đang tải…</p>
+      <div class="actions">
+        <button type="button" data-ref="popup-open-options">Khoá và cài đặt</button>
+      </div>
+      <h2>Mở Teams web</h2>
+      <ul class="links">
+        <li>
+          <a href="https://teams.cloud.microsoft/" target="_blank" rel="noopener noreferrer" data-ref="popup-open-teams"
+            >Teams cho công việc, trường học</a
+          >
+        </li>
+        <li>
+          <a href="https://teams.live.com/" target="_blank" rel="noopener noreferrer" data-ref="popup-open-teams-live"
+            >Teams cá nhân</a
+          >
+        </li>
+      </ul>
+      <h2>Mã hoá theo cuộc chat</h2>
+      <p class="soft" data-ref="conversation-empty" hidden>Chưa có cuộc chat nào được lưu.</p>
+      <ul class="list" data-ref="conversation-list"></ul>
+      <p class="status" role="status" aria-live="polite" data-ref="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+@import "../options/style.css";
+
+/* Large enough for a finger; below 16px a phone zooms in on a field that is tapped. */
+main { max-width: 680px; padding-bottom: 32px; }
+main > p { margin-top: 8px; }
+body, .soft { font-size: 15px; }
+button, .panel .file { min-height: 44px; padding: 8px 16px; font-size: 16px; }
+.panel .file { display: inline-flex; align-items: center; }
+.panel { margin-top: 14px; }
+.panel textarea { font-size: 16px; }
+.trust { padding: 8px 10px; border-left: 3px solid var(--accent); background: var(--bg-soft); }
+main > .actions { margin-top: 14px; }
+.main-button { width: 100%; }
+:disabled, .file:has(:disabled) { opacity: 0.55; }

@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Helper probe",
+  "version": "1",
+  "background": { "service_worker": "background.js" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "host_permissions": ["https://teams.cloud.microsoft/*"],
+  "content_scripts": [
+    { "matches": ["https://teams.cloud.microsoft/*"], "js": ["main.js"], "run_at": "document_start", "world": "MAIN" },
+    { "matches": ["https://teams.cloud.microsoft/*"], "js": ["content.js"], "run_at": "document_start" }
+  ]
+}
