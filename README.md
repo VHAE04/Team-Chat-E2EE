@@ -15,6 +15,8 @@ Extension cho Chrome và Edge (120 trở lên) · Manifest V3 · Không cần m�
 > **English:** Team Chat E2EE is a Chrome/Edge extension that adds per-conversation end-to-end encryption to Microsoft Teams on the web.
 > Messages are encrypted in your browser with AES-256-GCM, and the message key is wrapped for each recipient with RSA-OAEP.
 > There is no server. The interface and docs are in Vietnamese.
+<img width="463" height="155" alt="image" src="https://github.com/user-attachments/assets/39a2a573-3b74-49e5-a660-9bc310356182" />
+<img width="886" height="682" alt="image" src="https://github.com/user-attachments/assets/76c10e1a-ff1a-466c-ab9e-826671fd2232" />
 
 Tin được mã hoá trên máy bạn trước khi vào ô soạn tin của Teams. Teams chỉ nhận và lưu phần mã; người nhận có extension
 và đúng khoá thì đọc được ngay trong khung chat. Trong trình duyệt, extension hiện với tên **Mã hoá chat cho Teams**.
